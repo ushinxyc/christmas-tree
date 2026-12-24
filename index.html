@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
+<title>Ushin · 专属圣诞树</title>
+<meta name="description" content="Ushin 的专属圣诞树：金色星光粒子、冬日回忆和圣诞祝福。">
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<style>
+  html,body{
+    margin:0;padding:0;width:100%;height:100%;
+    overflow:hidden;background:#070b18;
+  }
+  iframe{
+    width:100vw;height:100vh;border:none;display:block;
+  }
+  .ushin-watermark{
+    position:fixed;
+    bottom:22px;
+    right:24px;
+    z-index:9999;
+    font-family:'Microsoft YaHei','PingFang SC',sans-serif;
+    font-size:16px;
+    font-weight:500;
+    color:rgba(255,215,0,0.68);
+    text-shadow:0 0 10px rgba(0,0,0,0.85);
+    letter-spacing:3px;
+    pointer-events:none;
+    user-select:none;
+    white-space:nowrap;
+  }
+  @media (max-width:600px){
+    .ushin-watermark{
+      bottom:16px;
+      right:16px;
+      font-size:14px;
+      letter-spacing:2px;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <!-- 圣诞树主体已自托管在本仓库的 tree/ 目录 -->
+  <iframe
+    src="./tree/"
+    title="Ushin 的专属圣诞树"
+    allow="camera; microphone; autoplay; fullscreen"
+    loading="eager">
+  </iframe>
+
+  <!-- Ushin 专属署名 -->
+  <div class="ushin-watermark">Ushin</div>
+
+</body>
+</html>
